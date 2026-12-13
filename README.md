@@ -110,7 +110,7 @@ seeking    →  SDE / Full-Stack / AI-ML internships · collaboration
 
 **Full-Stack · Backend · Payments.** A server-rendered booking platform where users list stays, pin them on a map, review them, save favourites, and book with real payment verification.
 
-<a href="https://wanderlust-we5p.onrender.com/listings"><img src="https://img.shields.io/badge/Live%20Demo-%E2%86%97-22D3EE?style=for-the-badge&labelColor=0D1117" alt="Live demo" /></a>
+<a href="https://wanderlust1travel.vercel.app/listings"><img src="https://img.shields.io/badge/Live%20Demo-%E2%86%97-22D3EE?style=for-the-badge&labelColor=0D1117" alt="Live demo" /></a>
 <a href="https://github.com/Yashwant439/Major_Project/tree/main/Airbnb"><img src="https://img.shields.io/badge/Source-GitHub-8B5CF6?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=F0F6FC" alt="Source code" /></a>
 
 **The problem.** A listings app becomes a real product once money and identity are involved: who can edit what, whether a payment actually happened, and what to do when it fails halfway. Wanderlust is built around getting those parts right.
@@ -163,13 +163,13 @@ seeking    →  SDE / Full-Stack / AI-ML internships · collaboration
 
 | Area | Tools |
 |:--|:--|
-| **Languages** | <img src="https://skillicons.dev/icons?i=c,cpp,java,py,js,ts,html,css&theme=dark" height="38" alt="C, C++, Java, Python, JavaScript, TypeScript, HTML, CSS" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap,vite&theme=dark" height="38" alt="React, Tailwind CSS, Bootstrap, Vite" /><br/>`EJS` `Chart.js` `Framer Motion` `Material UI` |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" height="38" alt="Node.js, Express, FastAPI" /><br/>`REST APIs` `JWT` `Passport.js` `OAuth 2.0` |
-| **Databases** | <img src="https://skillicons.dev/icons?i=mongodb&theme=dark" height="38" alt="MongoDB" /><br/>`Mongoose` `SQL` |
-| **AI / ML** | <img src="https://skillicons.dev/icons?i=py,sklearn&theme=dark" height="38" alt="Python, scikit-learn" /><br/>`pandas` `Logistic Regression` `Random Forest` `LLM APIs (Groq)` |
-| **Network Security** | `Scapy` `PCAP analysis` `IPsec (IKEv2 / ESP)` `strongSwan` |
-| **Tools & Deploy** | <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,vercel,netlify&theme=dark" height="38" alt="Git, GitHub, VS Code, Linux, Vercel, Netlify" /><br/>`Render` `Railway` `Nodemon` `Hoppscotch` `Unix CLI` |
+| **Languages** | <img src="assets/stack/languages.svg" height="38" alt="C, C++, Java, Python, JavaScript, TypeScript, HTML, CSS" /> |
+| **Frontend** | <img src="assets/stack/frontend.svg" height="38" alt="React, Tailwind CSS, Bootstrap, Vite, EJS, Chart.js, Framer Motion, Material UI" /> |
+| **Backend** | <img src="assets/stack/backend.svg" height="38" alt="Node.js, Express, FastAPI, Passport.js, JWT" /><br/><sub>REST APIs · OAuth 2.0 · role-based access control</sub> |
+| **Databases** | <img src="assets/stack/databases.svg" height="38" alt="MongoDB, Mongoose" /><br/><sub>SQL</sub> |
+| **AI / ML** | <img src="assets/stack/ai-ml.svg" height="38" alt="Python, scikit-learn, pandas" /><br/><sub>Logistic Regression · Random Forest · LLM APIs (Groq)</sub> |
+| **Network Security** | <img src="assets/stack/network-security.svg" height="38" alt="strongSwan" /><br/><sub>Scapy · PCAP analysis · IPsec (IKEv2 / ESP)</sub> |
+| **Tools & Deploy** | <img src="assets/stack/tools-deploy.svg" height="38" alt="Git, GitHub, VS Code, Bash / Unix CLI, Linux, Vercel, Netlify, Render, Railway, Nodemon, Hoppscotch" /> |
 
 <br/>
 
