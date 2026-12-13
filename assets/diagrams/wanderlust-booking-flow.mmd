@@ -1,0 +1,15 @@
+sequenceDiagram
+    autonumber
+    participant U as Guest
+    participant S as Express server
+    participant R as Razorpay
+    participant D as MongoDB
+    U->>S: Book dates
+    S->>S: Validate dates · compute nights + tax
+    S->>D: Save booking (pending)
+    S->>R: Create order
+    R-->>U: Checkout
+    U->>S: Payment callback
+    S->>S: Check owner and order ID · verify HMAC-SHA256 signature
+    S->>D: Mark booking paid
+    S-->>U: Confirmation email (Nodemailer)

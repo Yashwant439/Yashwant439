@@ -1,248 +1,218 @@
-<!-- CAPSULE RENDER HEADER -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:00FFFF,100:8B00FF&height=200&section=header&text=Yashwant%20Kumar%20Singh&fontSize=45&fontColor=FFFFFF&animation=twinkling&fontAlignY=65&desc=Full-Stack%20Developer%20%7C%20AI%2FML%20Enthusiast%20%7C%20Problem%20Solver&descAlignY=85&descSize=16&stroke=00FFFF&strokeWidth=2" />
-</div>
+<!-- ═══════════════════════════════  HERO  ═══════════════════════════════ -->
 
-<!-- TYPING ANIMATION -->
-<h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=800&color=00FFFF&center=true&vCenter=true&multiline=false&width=800&height=50&lines=console.log(%22Hello%2C+World!+%F0%9F%8C%8D%22);Building+Scalable+Full-Stack+Applications+%F0%9F%9A%80;Integrating+AI%2FML+into+Real-World+Problems+%F0%9F%A4%96;From+Code+to+Deployment+in+One+Shot+%E2%9A%A1;MERN+%2B+Python+%2B+AI+%3D+The+Holy+Trinity+%F0%9F%94%A5" alt="Typing SVG" />
-</h3>
-
-<!-- BADGES -->
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Yashwant439&label=👁️+PROFILE+VIEWS&color=00FFFF&style=flat-square" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/📍_Location-New_Delhi,_India-00FFFF?style=flat-square" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/🎓_B.Tech_CSE-DSEU_2024--2028-8B00FF?style=flat-square" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/☕_Coffee_Breaks-∞-FF6B6B?style=flat-square" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/🔥_Open_to-Internships-00FF88?style=flat-square" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&section=header&height=230&color=0:0891B2,100:7C3AED&text=Yashwant%20Kumar%20Singh&fontColor=F0F6FC&fontSize=46&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20Backend%20%C2%B7%20Applied%20ML&descSize=17&descAlignY=56&animation=fadeIn" width="100%" alt="Yashwant Kumar Singh — Full-Stack Developer, Backend, Applied ML" />
+
+<a href="https://yashwant439-portfolio.vercel.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=640&height=42&lines=Full-stack+apps+with+React%2C+Node.js+%26+MongoDB;Python+ML+models+wired+into+real+web+products;IPsec+VPN+analyzer+for+Smart+India+Hackathon+2026;B.Tech+CSE+%40+DSEU%2C+New+Delhi;Open+to+SDE+%26+AI%2FML+internships" alt="Typing intro" />
+</a>
+
+<br/>
+
+<a href="https://yashwant439-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-%E2%86%97-22D3EE?style=for-the-badge&labelColor=0D1117" alt="Portfolio" /></a>
+<a href="https://linkedin.com/in/yashwantkumarsingh"><img src="https://img.shields.io/badge/LinkedIn-%E2%86%97-22D3EE?style=for-the-badge&labelColor=0D1117" alt="LinkedIn" /></a>
+<a href="mailto:yashwantkumarsingh439@gmail.com"><img src="https://img.shields.io/badge/Email-%E2%86%97-22D3EE?style=for-the-badge&labelColor=0D1117" alt="Email" /></a>
+
+<br/>
+
+<img src="https://img.shields.io/badge/B.Tech%20CSE-DSEU%20%C2%B7%202024--2028-8B5CF6?style=flat-square&labelColor=161B22" alt="B.Tech CSE, DSEU 2024-2028" />
+<img src="https://img.shields.io/badge/Based%20in-New%20Delhi%2C%20India-8B5CF6?style=flat-square&labelColor=161B22" alt="New Delhi, India" />
+<img src="https://img.shields.io/badge/Status-Open%20to%20internships-22C55E?style=flat-square&labelColor=161B22" alt="Open to internships" />
+
 </div>
 
 <br/>
 
----
+## About
 
-## ⚡ WHO AM I?
+I'm a third-year **Computer Science & Engineering** student at **Delhi Skill and Entrepreneurship University (DSEU)**, New Delhi. I learn by building complete applications, from the database schema to a deployed URL.
 
-```javascript
-const Yashwant = {
-  
-  // 🧬 Identity
-  name       : "Yashwant Kumar Singh",
-  location   : "🏙️ New Delhi, India",
-  email      : "yashwantkumarsingh439@gmail.com",
+The work I enjoy most sits where **backend engineering meets machine learning**: training a model in Python, serving it behind an API, wiring it into a real product with authentication and data, and making sure the product still behaves when that model is slow or offline. For **Smart India Hackathon 2026**, I applied the same approach to network security as part of a team building an ML-assisted IPsec VPN analyzer.
 
-  // 💻 The Stack I Breathe
-  primaryStack : ["MongoDB", "Express.js", "React.js", "Node.js"],
-  alsoKnows    : ["Python", "AI/ML", "REST APIs", "Tailwind CSS"],
-
-  // 🔥 Passions
-  passions  : ["Clean Code", "Real-time Apps", "AI Integration", "UI/UX"],
-  hobbies   : ["Hackathons 🏆", "Open Source 🌍", "Tech Communities 💡"],
-
-  // 🚀 Current Mission
-  seeking   : ["AI/ML Internship", "Full-Stack Internship", "Freelance Collab"],
-  superPower: "Turning ☕ Coffee into scalable backends",
-  
-  // 💬 Life Philosophy
-  funFact   : "Every commit is a lesson in disguise. git commit -m 'learned something new' 🎯"
-};
+```text
+focus      →  full-stack web · backend engineering · applied AI/ML
+building   →  role-based apps, ML microservices, payment & auth flows, security tooling
+stack      →  MongoDB · Express · React · Node.js  +  Python · FastAPI · scikit-learn
+seeking    →  SDE / Full-Stack / AI-ML internships · collaboration
 ```
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yashwant439&bg_color=000000&color=00FFFF&line=8B00FF&point=FFFFFF&area=true&hide_border=true" alt="Contribution Graph" />
-</div>
-
----
-
-## 🛠️ TECH ARSENAL
-
-<div align="center">
-
-### 🌐 Languages
-![HTML5](https://img.shields.io/badge/-HTML5-000?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/-CSS3-000?style=for-the-badge&logo=css3&logoColor=1572B6)
-![JavaScript](https://img.shields.io/badge/-JavaScript-000?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Python](https://img.shields.io/badge/-Python-000?style=for-the-badge&logo=python&logoColor=3776AB)
-![Java](https://img.shields.io/badge/-Java-000?style=for-the-badge&logo=openjdk&logoColor=FF6B35)
-![C](https://img.shields.io/badge/-C-000?style=for-the-badge&logo=c&logoColor=A8B9CC)
-![C++](https://img.shields.io/badge/-C++-000?style=for-the-badge&logo=c%2B%2B&logoColor=00599C)
-
-### ⚛️ Frameworks & Libraries
-![React](https://img.shields.io/badge/-React-000?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/-Node.js-000?style=for-the-badge&logo=node.js&logoColor=339933)
-![Express.js](https://img.shields.io/badge/-Express.js-000?style=for-the-badge&logo=express&logoColor=FFFFFF)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-000?style=for-the-badge&logo=bootstrap&logoColor=7952B3)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-000?style=for-the-badge&logo=tailwind-css&logoColor=38BDF8)
-![EJS](https://img.shields.io/badge/-EJS-000?style=for-the-badge&logo=ejs&logoColor=B4CA65)
-
-### 🗄️ Databases & APIs
-![MongoDB](https://img.shields.io/badge/-MongoDB-000?style=for-the-badge&logo=mongodb&logoColor=47A248)
-![Mongoose](https://img.shields.io/badge/-Mongoose-000?style=for-the-badge&logo=mongoose&logoColor=880000)
-![SQL](https://img.shields.io/badge/-SQL-000?style=for-the-badge&logo=mysql&logoColor=4479A1)
-![REST APIs](https://img.shields.io/badge/-RESTful_APIs-000?style=for-the-badge&logo=fastapi&logoColor=00FFFF)
-
-### 🔧 Tools & DevOps
-![Git](https://img.shields.io/badge/-Git-000?style=for-the-badge&logo=git&logoColor=F05032)
-![VS Code](https://img.shields.io/badge/-VS_Code-000?style=for-the-badge&logo=visual-studio-code&logoColor=007ACC)
-![Vite](https://img.shields.io/badge/-Vite.js-000?style=for-the-badge&logo=vite&logoColor=646CFF)
-![Nodemon](https://img.shields.io/badge/-Nodemon-000?style=for-the-badge&logo=nodemon&logoColor=76D04B)
-![Hoppscotch](https://img.shields.io/badge/-Hoppscotch-000?style=for-the-badge&logo=hoppscotch&logoColor=31C48D)
-![Unix](https://img.shields.io/badge/-Unix_CLI-000?style=for-the-badge&logo=linux&logoColor=FCC624)
-
-### ☁️ Deployment Platforms
-![Vercel](https://img.shields.io/badge/-Vercel-000?style=for-the-badge&logo=vercel&logoColor=FFFFFF)
-![Render](https://img.shields.io/badge/-Render-000?style=for-the-badge&logo=render&logoColor=00FFFF)
-![Netlify](https://img.shields.io/badge/-Netlify-000?style=for-the-badge&logo=netlify&logoColor=00C7B7)
-![GitHub](https://img.shields.io/badge/-GitHub-000?style=for-the-badge&logo=github&logoColor=FFFFFF)
-
-</div>
-
----
-
-## 🚀 FEATURED PROJECTS
-
-> *"Don't just build projects — build experiences that matter."*
-
----
-
-### 🧠 1. Advanced Diabetes Patient Management System — AI × Healthcare
-
-<div align="center">
-  
-[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-diabetespredictions--vert.vercel.app-00FFFF?style=for-the-badge)](https://diabetespredictions-vert.vercel.app/)
-[![GitHub](https://img.shields.io/badge/💻_Source_Code-GitHub-8B00FF?style=for-the-badge&logo=github)](https://github.com/Yashwant439/diabetesprediction)
-</div>
-
-```python
-🩺 PROJECT = {
-    "type"    : "Full-Stack Web App + AI/ML Integration",
-    "impact"  : "Real-time diabetes complication risk prediction",
-    "stack"   : ["React", "Node.js", "Express", "MongoDB", "Python ML Models"],
-    "features": [
-        "🤖 AI-driven risk prediction using Python ML models",
-        "📊 Interactive dashboards: HbA1c trends, risk gauges, visit history",
-        "👩‍⚕️ Separate Doctor & Patient dashboards",
-        "💬 Real-time AI chat assistant + automated recommendations",
-        "📈 Actionable clinical insights for proactive care"
-    ]
-}
-```
-
----
-
-### ✈️ 2. Wanderlust — Full-Stack Travel Experience Platform
-
-<div align="center">
-
-[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-wanderlust--we5p.onrender.com-00FFFF?style=for-the-badge)](https://wanderlust-we5p.onrender.com/listings)
-[![GitHub](https://img.shields.io/badge/💻_Source_Code-GitHub-8B00FF?style=for-the-badge&logo=github)](https://github.com/Yashwant439/Major_Project/tree/main/Airbnb)
-
-</div>
-
-```javascript
-🌍 PROJECT = {
-    type    : "Full-Stack MVC Travel Booking Platform",
-    stack   : ["Node.js", "Express.js", "MongoDB", "EJS", "Bootstrap"],
-    features: [
-        "🗺️  Leaflet.js for interactive map rendering & geolocation",
-        "📸 Cloudinary for image uploads & optimization",
-        "🔐 Secure authentication via Passport.js & session management",
-        "⚡ Axios for efficient client-side API communication",
-        "🏡 User-generated listings with full CRUD functionality"
-    ]
-}
-```
-
----
-
-### 🌐 3. Developer Portfolio — Personal Brand Hub
-
-<div align="center">
-
-[![Live Demo](https://img.shields.io/badge/🌐_Live_Site-yashwant439--portfolio.vercel.app-00FFFF?style=for-the-badge)](https://yashwant439-portfolio.vercel.app/)
-[![GitHub](https://img.shields.io/badge/💻_Source_Code-GitHub-8B00FF?style=for-the-badge&logo=github)](https://github.com/Yashwant439/Major_Project/tree/main/Portfolio)
-
-</div>
-
-```html
-<!-- Portfolio Highlights -->
-✅ Modern responsive UI built with HTML & CSS
-✅ Deployed on Vercel for blazing-fast performance  
-✅ Showcases projects, skills & contact in one sleek place
-✅ Optimized for SEO + mobile experience
-```
-
----
-
-## 📊 GITHUB ANALYTICS
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Yashwant439&show_icons=true&theme=dark&hide_border=true&icon_color=00FFFF&bg_color=0d0d0d&title_color=00FFFF&text_color=FFFFFF&count_private=true&include_all_commits=true" alt="GitHub Stats" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Yashwant439&theme=black-ice&hide_border=true&stroke=0000&background=0d0d0d&ring=00FFFF&fire=8B00FF&currStreakLabel=00FFFF" alt="GitHub Streak" />
 
 <br/>
 
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yashwant439&layout=compact&theme=dark&hide_border=true&bg_color=0d0d0d&title_color=00FFFF&text_color=FFFFFF&langs_count=8" alt="Top Languages" />
+## Featured Projects
+
+<!-- ─────────────────────────────  PROJECT 01  ───────────────────────────── -->
+
+### `01` &nbsp;Diabetes Patient Management System
+
+**Full-Stack · AI/ML · Healthcare.** A role-based platform where doctors log patient visits and get ML-backed diabetes risk estimates and medicine suggestions, while patients see their own trends and talk to a guard-railed AI assistant.
+
+<a href="https://diabetespredictions-vert.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-%E2%86%97-22D3EE?style=for-the-badge&labelColor=0D1117" alt="Live demo" /></a>
+<a href="https://github.com/Yashwant439/diabetesprediction"><img src="https://img.shields.io/badge/Source-GitHub-8B5CF6?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=F0F6FC" alt="Source code" /></a>
+
+**The problem.** In a busy outpatient clinic, a patient's history is spread across visits and early risk signals are easy to miss. Patients, in turn, find probabilistic risk hard to understand. This project turns routine visit data (age, BMI, HbA1c, blood glucose, comorbidities, smoking history) into a risk estimate the doctor can act on and a simpler summary the patient can follow.
+
+**Architecture.** Three independently deployed services: a React frontend, a Node/Express API, and two Python FastAPI model services.
+
+<p align="center"><img src="assets/diagrams/diabetes-architecture.svg" width="680" alt="Architecture: React SPA calls the Express API (REST + JWT), which uses MongoDB and calls two FastAPI ML services with timeout and retry; the ML service also calls Groq Llama 3.1 for the assistant" /></p>
+
+**Engineering highlights**
+
+- **Two ML microservices.** A scikit-learn Logistic Regression pipeline (median / most-frequent imputation, one-hot encoding, balanced class weights) returns a risk probability. A Random Forest model trained on 36 patient features suggests a medicine and dosage, with per-prediction confidence scores.
+- **Resilient service calls.** The Express API calls both model services with configurable timeouts and retry with backoff, so a cold-starting model service doesn't break the doctor's workflow.
+- **Role-based access.** JWT auth with bcrypt password hashing and a `requireRole` middleware separating Doctor and Patient routes. Doctors create patients, and the system issues each patient a generated ID and one-time password.
+- **Layered backend.** Routes → validators (`express-validator`) → controllers → services → Mongoose models, with centralised error handling and Helmet security headers.
+- **Longitudinal dashboards.** Chart.js visualisations of HbA1c and glucose trends, a risk gauge, and full visit history for both roles.
+- **Guard-railed LLM assistant.** The patient chat sends the prediction context to Llama 3.1 through Groq, with a system prompt that forbids diagnosis, prescriptions and emergency advice.
+
+**Stack:** `React 18` `React Router` `Chart.js` `Framer Motion` `Bootstrap` · `Node.js` `Express` `MongoDB` `Mongoose` `JWT` · `Python` `FastAPI` `scikit-learn` `pandas` · `Groq API` · `Vercel` `Railway`
+
+> [!NOTE]
+> This is a software engineering project, not a clinically validated diagnostic tool. Its predictions are meant to demonstrate ML integration and should not be used for medical decisions.
+
+<br/>
+
+<!-- ─────────────────────────────  PROJECT 02  ───────────────────────────── -->
+
+### `02` &nbsp;IPsec VPN Analyzer: Smart India Hackathon 2026
+
+**Network Security · ML · Team project.** A local-first workstation that takes an IPsec packet capture and separates what the packets *prove*, what ML models *estimate*, and what remains *unknown*. It then scores the tunnel's cryptographic posture and generates audit reports. Built for NTRO problem statement **PS 26160**.
+
+<a href="https://github.com/Prayas536/sih-ipsec"><img src="https://img.shields.io/badge/Source-GitHub-8B5CF6?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=F0F6FC" alt="Source code" /></a>
+<a href="https://github.com/Prayas536/sih-ipsec/tree/main/demo"><img src="https://img.shields.io/badge/Demo%20%26%20Sample%20Reports-%E2%86%97-22D3EE?style=for-the-badge&labelColor=0D1117" alt="Demo and sample reports" /></a>
+
+<img src="https://raw.githubusercontent.com/Prayas536/sih-ipsec/main/demo/dark-analysis-preview.png" width="100%" alt="IPsec analyzer dashboard: evidence-adjusted score, negotiated suite, inferred workload and threat matrix" />
+
+**The problem.** An IPsec tunnel can report "connected" while it negotiates weak cryptography such as 3DES, 1024-bit Diffie-Hellman or no Perfect Forward Secrecy. And because ESP encrypts the payload, normal deep packet inspection can't see what traffic runs inside. Analysts end up reconstructing each capture by hand, and it's easy to blur what was observed with what was guessed.
+
+**How it works**
+
+<p align="center"><img src="assets/diagrams/ipsec-analyzer-architecture.svg" width="500" alt="Architecture: PCAP goes to the React + TypeScript dashboard, which decodes via the Scapy service, then the feature extractor and four Random Forest models; the dashboard and gateway agent send data to the Analysis API, which calls a constrained Groq LLM" /></p>
+
+**Engineering highlights**
+
+- **Evidence hierarchy.** Every field carries its source (`PCAP_OBSERVED > GATEWAY_TELEMETRY > ML_INFERENCE > UNKNOWN`). A model prediction can never overwrite an observed value, and an unknown transform can never pass a security check.
+- **Deterministic security scoring.** A 0–100 rule engine flags legacy IKEv1, 64-bit block ciphers (Sweet32, CVE-2016-2183) and weak DH groups (Logjam, CVE-2015-4000), with a remediation for each finding. Evidence coverage is reported separately from risk.
+- **Crypto-parameter models trained on verified lab data.** Labelled captures come from a two-VM strongSwan testbed, and a run is kept only if both peers negotiated exactly the requested settings. On a held-out set of 31 captures: hash 100%, PFS 96.8%, DH group 93.5%, cipher 61.3%. These are small, controlled-lab results and are presented as estimates, not proof.
+- **Encrypted-traffic workload classifier.** Built on 455 labelled flows across 7 classes (Email, File Transfer, ICMP, Video, VoIP, Web, WhatsApp). It uses 11 flow-shape features such as packet sizes, timing, rate and symmetry, and runs in the browser without decrypting anything.
+- **Guard-railed AI reports.** Executive and technical reports export as Markdown, JSON and PDF. Optional LLM prose receives only minimised facts (no IPs, SPIs or identities), and its output is schema-validated so it cannot add, remove or change findings.
+- **Local-first services.** Docker Compose runs the frontend, Scapy service and API on localhost. Agent ingestion uses bearer tokens with constant-time comparison, request-size limits and endpoint pseudonymisation, and the Python services have their own test suites.
+
+**My role:** integrated the ML PCAP-analysis pipeline into the dashboard, built the AI-assisted security reporting workstation, worked on the security assessment view and report generation, created the labelled workload dataset and synthetic workload test PCAPs (Scapy), and prepared the SIH presentation.
+
+**Stack:** `React 19` `TypeScript` `Vite` `Tailwind CSS` · `Python` `Scapy` `scikit-learn` `pandas` · `SQLite` · `Groq API` `jsPDF` · `Docker Compose` `strongSwan`
+
+<br/>
+
+<!-- ─────────────────────────────  PROJECT 03  ───────────────────────────── -->
+
+### `03` &nbsp;Wanderlust: Travel Stays Platform
+
+**Full-Stack · Backend · Payments.** A server-rendered booking platform where users list stays, pin them on a map, review them, save favourites, and book with real payment verification.
+
+<a href="https://wanderlust-we5p.onrender.com/listings"><img src="https://img.shields.io/badge/Live%20Demo-%E2%86%97-22D3EE?style=for-the-badge&labelColor=0D1117" alt="Live demo" /></a>
+<a href="https://github.com/Yashwant439/Major_Project/tree/main/Airbnb"><img src="https://img.shields.io/badge/Source-GitHub-8B5CF6?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=F0F6FC" alt="Source code" /></a>
+
+**The problem.** A listings app becomes a real product once money and identity are involved: who can edit what, whether a payment actually happened, and what to do when it fails halfway. Wanderlust is built around getting those parts right.
+
+**Booking & payment flow**
+
+<p align="center"><img src="assets/diagrams/wanderlust-booking-flow.svg" width="100%" alt="Booking flow: guest books dates, server validates and computes price, saves a pending booking, creates a Razorpay order, verifies the payment signature, marks the booking paid and emails a confirmation" /></p>
+
+**Engineering highlights**
+
+- **MVC on Express 5.** Separate routes, controllers and Mongoose models for listings, reviews, bookings, wishlists, auth and a user dashboard.
+- **Authentication.** Passport.js with a local strategy (`passport-local-mongoose`) and Google OAuth 2.0. Sessions are persisted in MongoDB via `connect-mongo` with `httpOnly` cookies, and ownership middleware ensures only a listing's owner or a review's author can modify it.
+- **Payments done carefully.** Prices are computed server-side, a pending booking is cleaned up if order creation fails, and every Razorpay callback is checked for ownership, order match and a valid HMAC signature before the booking is confirmed.
+- **Maps & media.** Locations are geocoded through OpenStreetMap Nominatim into GeoJSON points (with a `2dsphere` index) and rendered with Leaflet. Images are uploaded through Multer straight to Cloudinary.
+- **Hardening.** Joi schema validation, a Helmet Content-Security-Policy, and a custom NoSQL-injection sanitiser written to work with Express 5's read-only `req.query`.
+- **Tested.** Unit tests on Node's built-in `assert` cover the payment utilities, booking and listing controllers, and middleware.
+
+**Stack:** `Node.js` `Express 5` `MongoDB` `Mongoose` `EJS` `Bootstrap` · `Passport.js` `Google OAuth` · `Razorpay` `Cloudinary` `Leaflet` `Nodemailer` `Joi` `Helmet` · `Render`
+
+<br/>
+
+<!-- ─────────────────────────────  PROJECT 04  ───────────────────────────── -->
+
+### `04` &nbsp;Developer Portfolio
+
+**Frontend · Personal brand.** My portfolio site, server-rendered with Express and EJS, with a working contact form and a small built-in AI assistant.
+
+<a href="https://yashwant439-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Live%20Site-%E2%86%97-22D3EE?style=for-the-badge&labelColor=0D1117" alt="Live site" /></a>
+<a href="https://github.com/Yashwant439/Major_Project/tree/main/Portfolio"><img src="https://img.shields.io/badge/Source-GitHub-8B5CF6?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=F0F6FC" alt="Source code" /></a>
+
+- **Responsive single-page layout** in hand-written HTML & CSS, with a terminal-style hero and sections for skills, projects, GitHub and contact.
+- **Contact form that actually sends mail** through Nodemailer, with server-side validation, flash messages and rate limiting against spam.
+- **YAVIS, an AI chat assistant** that answers visitors' questions through the Groq API on a rate-limited endpoint.
+- **Built for discovery:** meta, Open Graph and Twitter Card tags, `sitemap.xml`, `robots.txt`, and gzip compression. Deployed on Vercel.
+
+**Stack:** `HTML` `CSS` `JavaScript` · `Node.js` `Express 5` `EJS` · `Nodemailer` `express-rate-limit` · `Groq API` · `Vercel`
+
+<br/>
+
+### More builds
+
+| Project | What it is | Built with | Links |
+|:--|:--|:--|:--|
+| **CVWizaard** | Resume builder with live preview, layout and colour-theme options | React 19 · Vite · Tailwind CSS · Material UI · Framer Motion | [Live](https://cvwizaard.netlify.app/) · [Code](https://github.com/Yashwant439/Major_Project/tree/main/ResumeBuilder) |
+| **SkyCast** | Weather app built on the OpenWeatherMap API | React 19 · Vite | [Live](https://skycast-iyab.onrender.com/) · [Code](https://github.com/Yashwant439/Major_Project/tree/main/WeatherApp) |
+
+<br/>
+
+## Tech Stack
+
+| Area | Tools |
+|:--|:--|
+| **Languages** | <img src="https://skillicons.dev/icons?i=c,cpp,java,py,js,ts,html,css&theme=dark" height="38" alt="C, C++, Java, Python, JavaScript, TypeScript, HTML, CSS" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap,vite&theme=dark" height="38" alt="React, Tailwind CSS, Bootstrap, Vite" /><br/>`EJS` `Chart.js` `Framer Motion` `Material UI` |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" height="38" alt="Node.js, Express, FastAPI" /><br/>`REST APIs` `JWT` `Passport.js` `OAuth 2.0` |
+| **Databases** | <img src="https://skillicons.dev/icons?i=mongodb&theme=dark" height="38" alt="MongoDB" /><br/>`Mongoose` `SQL` |
+| **AI / ML** | <img src="https://skillicons.dev/icons?i=py,sklearn&theme=dark" height="38" alt="Python, scikit-learn" /><br/>`pandas` `Logistic Regression` `Random Forest` `LLM APIs (Groq)` |
+| **Network Security** | `Scapy` `PCAP analysis` `IPsec (IKEv2 / ESP)` `strongSwan` |
+| **Tools & Deploy** | <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,vercel,netlify&theme=dark" height="38" alt="Git, GitHub, VS Code, Linux, Vercel, Netlify" /><br/>`Render` `Railway` `Nodemon` `Hoppscotch` `Unix CLI` |
+
+<br/>
+
+## Where I'm Focused
+
+- **Applied ML inside products.** Serving trained models behind APIs and integrating them into full-stack apps, as in the diabetes platform's two FastAPI services and the SIH analyzer's crypto-parameter models.
+- **Backend fundamentals.** Auth and access control, input validation, payment verification, failure handling and tests.
+- **Next step.** An internship where I can do this on a real team, in full-stack, backend or AI/ML.
+
+<br/>
+
+## GitHub Activity
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=Yashwant439&theme=dark&hide_border=true&background=0D1117&stroke=30363D&ring=22D3EE&fire=8B5CF6&currStreakNum=F0F6FC&currStreakLabel=22D3EE&sideNums=F0F6FC&sideLabels=8B949E&dates=8B949E" width="70%" alt="GitHub streak stats" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yashwant439/Yashwant439/output/contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yashwant439/Yashwant439/output/contribution-graph-light.svg" />
+  <img src="https://raw.githubusercontent.com/Yashwant439/Yashwant439/output/contribution-graph-dark.svg" width="100%" alt="Contribution graph" />
+</picture>
 
 </div>
 
----
+<br/>
 
-## 🏆 GITHUB TROPHIES
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Yashwant439&theme=darkhub&no-frame=true&no-bg=true&margin-w=4&row=1" alt="GitHub Trophies" />
-</div>
-
----
-
-## 🤝 LET'S CONNECT & BUILD SOMETHING AMAZING
+## Connect
 
 <div align="center">
 
-<a href="https://yashwant439-portfolio.vercel.app/" target="_blank">
-  <img src="https://img.shields.io/badge/🌐_Portfolio-yashwant439--portfolio.vercel.app-000?style=for-the-badge&logoColor=00FFFF&color=000000&labelColor=00FFFF" />
-</a>
-&nbsp;
-<a href="https://linkedin.com/in/yashwantkumarsingh" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-Yashwant_Kumar_Singh-000?style=for-the-badge&logo=linkedin&logoColor=00FFFF" />
-</a>
-&nbsp;
-<a href="mailto:yashwantkumarsingh439@gmail.com" target="_blank">
-  <img src="https://img.shields.io/badge/Email-yashwantkumarsingh439@gmail.com-000?style=for-the-badge&logo=gmail&logoColor=FF4B4B" />
-</a>
-&nbsp;
-<a href="https://github.com/Yashwant439" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-Yashwant439-000?style=for-the-badge&logo=github&logoColor=FFFFFF" />
-</a>
+I'm looking for **internships in full-stack, backend or AI/ML engineering** and I'm happy to collaborate on projects.<br/>
+The fastest way to reach me is email.
+
+<br/>
+
+<a href="https://yashwant439-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-yashwant439--portfolio.vercel.app-22D3EE?style=for-the-badge&labelColor=0D1117" alt="Portfolio" /></a>
+<a href="https://linkedin.com/in/yashwantkumarsingh"><img src="https://img.shields.io/badge/LinkedIn-yashwantkumarsingh-22D3EE?style=for-the-badge&labelColor=0D1117" alt="LinkedIn" /></a>
+<a href="mailto:yashwantkumarsingh439@gmail.com"><img src="https://img.shields.io/badge/Email-yashwantkumarsingh439%40gmail.com-8B5CF6?style=for-the-badge&labelColor=0D1117&logo=gmail&logoColor=F0F6FC" alt="Email" /></a>
+<a href="https://github.com/Yashwant439"><img src="https://img.shields.io/badge/GitHub-Yashwant439-8B5CF6?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=F0F6FC" alt="GitHub" /></a>
 
 <br/><br/>
 
-```txt
- ____________________________________________________
-|                                                    |
-|   🚀 Open to: AI/ML Internships                   |
-|   💼 Open to: Full-Stack Internships               |
-|   🤝 Open to: Freelance & Collaboration            |
-|   📬 Let's talk: yashwantkumarsingh439@gmail.com  |
-|____________________________________________________|
-```
-
-</div>
-
----
-
-<div align="center">
-
-### ⚡ *"Every line of code is a step toward making the world smarter."* ⚡
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B00FF,100:00FFFF&height=120&section=footer&text=Happy+Coding!+🚀&fontColor=FFFFFF&fontSize=28&animation=twinkling"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:7C3AED,100:0891B2" width="100%" alt="" />
 
 </div>

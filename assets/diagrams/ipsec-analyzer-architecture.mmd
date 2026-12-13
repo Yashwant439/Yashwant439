@@ -1,0 +1,13 @@
+flowchart TB
+    CAP["PCAP / PCAPNG"] --> UI["React + TypeScript dashboard<br/>browser parser · rule engine"]
+    UI -->|"decode"| SC["Scapy service<br/>IKEv1 / IKEv2 · ESP · NAT-T"]
+    SC --> FX["Feature extractor<br/>18 packet statistics"]
+    FX --> RF["4 Random Forest models<br/>cipher · hash · DH · PFS"]
+    UI --> API["Analysis API<br/>SQLite · telemetry · reports"]
+    AG["Gateway agent<br/>sanitised metadata"] -->|"bearer token"| API
+    API --> LLM["Groq LLM<br/>constrained report prose"]
+
+    classDef svc fill:#0D1117,stroke:#22D3EE,color:#F0F6FC
+    classDef ml fill:#0D1117,stroke:#8B5CF6,color:#F0F6FC
+    class CAP,UI,SC,API,AG svc
+    class FX,RF,LLM ml

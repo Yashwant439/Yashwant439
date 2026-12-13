@@ -1,0 +1,11 @@
+flowchart TB
+    UI["React 18 SPA<br/>Doctor and Patient portals"] -->|"REST · JWT"| API["Express API<br/>RBAC · validation · Helmet"]
+    API --> DB[("MongoDB<br/>users · patients · visits")]
+    API -->|"timeout + retry"| ML1["FastAPI · ML service<br/>Logistic Regression risk model"]
+    API -->|"timeout + retry"| ML2["FastAPI · ML2 service<br/>Random Forest medicine + dosage"]
+    ML1 --> LLM["Groq · Llama 3.1 8B<br/>non-diagnostic assistant"]
+
+    classDef svc fill:#0D1117,stroke:#22D3EE,color:#F0F6FC
+    classDef ml fill:#0D1117,stroke:#8B5CF6,color:#F0F6FC
+    class UI,API,DB svc
+    class ML1,ML2,LLM ml
